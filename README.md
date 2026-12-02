@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Fundment provides a modern wealth‑management platform that enables advisers and institutions to run portfolios, offer custody, and operate pensions at scale. The solution combines infrastructure, data, and integration capabilities, delivering a unified experience for client onboarding, portfolio management, compliance, and reporting. Fundment’s APIs allow seamless connectivity to third‑party tools, custom indexing, and automated workflows, helping firms accelerate digital transformation and improve client outcomes.
+Fundment provides a modern wealth‑management platform for advisory firms and institutions, offering end‑to‑end infrastructure for onboarding, portfolio construction, execution, reporting and client experience. Built on proprietary technology, the platform integrates custody, compliance and open developer tools, enabling firms to scale advice into action quickly and securely.
 
-**Areas:** Wealth Management · FinTech · APIs · Platform · Advisory
+**Areas:** Company · WealthManagement · Platform · Advisory · FinTech
 
 ## Fundment on APIs.io
 
@@ -74,7 +74,7 @@ Everything profiled for Fundment is published on APIs.io rather than in this rep
 
 ### APIs (1)
 
-- [Fundment API](https://apis.io/apis/fundment/fundment-api/) — Fundment offers an API‑first infrastructure for wealth‑management platforms. Documentation is listed on the Developers page but no public machine‑readable…
+- [Fundment API](https://apis.io/apis/fundment/fundment-api/) — Fundment offers a clean, modern RESTful API for wealth‑management platform features. Documentation is available at the Developers page.
 
 ### Published properties
 
@@ -90,8 +90,8 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.fundment.com/en_gb)
-- [Documentation](https://dev.fundment.com/)
+- [Website](https://www.fundment.com)
+- [Documentation](https://www.fundment.com/en_gb/documentation)
 - [Privacy policy](https://www.fundment.com/en_gb/privacy-policy)
 
 ## API Evangelist rating
